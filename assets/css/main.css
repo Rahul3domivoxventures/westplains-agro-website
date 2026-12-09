@@ -2544,3 +2544,16 @@ body {
   font-weight: 300;
   line-height: 1;
 }
+
+@media (max-width: 1024px) {
+  .nav-cta-mobile {
+    display: inline-flex;
+    margin-top: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    width: 100%;
+  }
+}
