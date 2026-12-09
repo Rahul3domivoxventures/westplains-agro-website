@@ -3,4 +3,4 @@ Allow: /
 Disallow: /thank-you/
 Disallow: /contact.php
 
-Sitemap: https://www.westplainsagro.in/sitemap.xml
+Sitemap: https://westplains.site/sitemap.xml

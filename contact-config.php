@@ -9,7 +9,7 @@ return [
     'recipient' => 'biourja.ops@biourja.com',
 
     // Envelope sender. Use an address on the hosted domain to satisfy SPF/DKIM.
-    'from' => 'no-reply@westplainsagro.in',
+    'from' => 'no-reply@westplains.site',
     'from_name' => 'Westplains Agro Website',
 
     // Reply-To is set to the enquirer's address automatically.

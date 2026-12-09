@@ -4,7 +4,7 @@
  * Required environment variables for email delivery:
  *   RESEND_API_KEY   API key from resend.com
  *   CONTACT_TO       recipient address (defaults to biourja.ops@biourja.com)
- *   CONTACT_FROM     verified sender, e.g. "Westplains Agro <website@westplainsagro.in>"
+ *   CONTACT_FROM     verified sender, e.g. "Westplains Agro <website@westplains.site>"
  *
  * Alternative: set CONTACT_WEBHOOK_URL to forward the enquiry as JSON to a CRM
  * or automation platform. The endpoint never stores submissions on disk.
@@ -166,7 +166,7 @@ export default async function handler(request) {
           name, company, email, phone, country,
           interest: ALLOWED[interest], product, message,
           submittedAt: new Date().toISOString(),
-          source: "westplainsagro.in",
+          source: "westplains.site",
         }),
       });
       if (!response.ok) {

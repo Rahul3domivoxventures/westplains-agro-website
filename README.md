@@ -32,7 +32,7 @@ To enable email delivery for the contact form, add these environment variables i
 | --- | --- |
 | `RESEND_API_KEY` | API key from [resend.com](https://resend.com). Required for email delivery. |
 | `CONTACT_TO` | Recipient address. Defaults to `biourja.ops@biourja.com`. |
-| `CONTACT_FROM` | Verified sender, for example `Westplains Agro <website@westplainsagro.in>`. |
+| `CONTACT_FROM` | Verified sender, for example `Westplains Agro <website@westplains.site>`. |
 
 Alternatively, set `CONTACT_WEBHOOK_URL` to forward enquiries as JSON to a CRM or automation platform. If neither is configured, the form shows a direct email fallback link instead of silently failing.
 
