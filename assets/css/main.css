@@ -595,7 +595,7 @@ h3 {
 }
 
 .nav-open .nav-toggle span:nth-child(1) {
-  transform: translateY(5.5px) rotate(45deg);
+  transform: translateY(9px) rotate(45deg);
 }
 
 .nav-open .nav-toggle span:nth-child(2) {
@@ -603,7 +603,7 @@ h3 {
 }
 
 .nav-open .nav-toggle span:nth-child(3) {
-  transform: translateY(-5.5px) rotate(-45deg);
+  transform: translateY(-9px) rotate(-45deg);
 }
 
 /* Home hero
@@ -2511,9 +2511,36 @@ body {
 }
 
 /* Place a map label above its marker where horizontal space is tight. */
-.map-marker--up span {
-  left: 50%;
-  top: auto;
-  bottom: 16px;
-  transform: translateX(-50%);
+.map-marker--left span {
+  left: auto;
+  right: 15px;
+  top: -7px;
+  transform: none;
+}
+
+/* backdrop-filter creates a containing block for fixed children; disable it
+   on mobile so the navigation drawer is positioned against the viewport. */
+@media (max-width: 1024px) {
+  .site-header {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* Use a single typographic close glyph instead of rotating the three bars. */
+.nav-open .nav-toggle span {
+  opacity: 0 !important;
+  transform: none !important;
+}
+
+.nav-open .nav-toggle::after {
+  content: "\00d7";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--white);
+  font-size: 2rem;
+  font-weight: 300;
+  line-height: 1;
 }

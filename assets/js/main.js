@@ -34,8 +34,8 @@
 
   function closeNav() {
     if (!nav || !toggle) return;
-    nav.classList.remove("nav-open");
-    body.classList.remove("nav-locked");
+    nav.classList.remove("is-open");
+    body.classList.remove("nav-open");
     toggle.setAttribute("aria-expanded", "false");
     toggle.setAttribute("aria-label", "Open menu");
     doc.querySelectorAll(".nav-item.is-open").forEach(function (item) {
@@ -45,8 +45,8 @@
 
   if (toggle && nav) {
     toggle.addEventListener("click", function () {
-      var open = nav.classList.toggle("nav-open");
-      body.classList.toggle("nav-locked", open);
+      var open = nav.classList.toggle("is-open");
+      body.classList.toggle("nav-open", open);
       toggle.setAttribute("aria-expanded", String(open));
       toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
       if (!open) {
