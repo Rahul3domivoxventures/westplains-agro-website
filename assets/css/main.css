@@ -2012,12 +2012,15 @@ h3 {
     padding: 6rem 2rem 2rem;
     overflow-y: auto;
     background: var(--forest-deep);
-    transform: translateX(100%);
-    transition: transform 0.4s var(--ease);
+    transform: none;
+    clip-path: inset(0 0 0 100%);
+    visibility: hidden;
+    transition: clip-path 0.4s var(--ease), visibility 0.4s;
   }
 
   .nav.is-open {
-    transform: none;
+    clip-path: inset(0);
+    visibility: visible;
   }
 
   .nav-item {
@@ -2478,4 +2481,39 @@ h3 {
   .faq-aside {
     position: static;
   }
+}
+
+/* Prevent off-canvas navigation from widening the mobile layout viewport. */
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+@supports not (overflow: clip) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Contact detail icons: constrain the inline SVG to an icon size. */
+.contact-detail > span {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 0.75rem;
+  color: var(--clay);
+}
+
+.contact-detail > span svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Place a map label above its marker where horizontal space is tight. */
+.map-marker--up span {
+  left: 50%;
+  top: auto;
+  bottom: 16px;
+  transform: translateX(-50%);
 }
