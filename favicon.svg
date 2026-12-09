@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Westplains Agro">
+  <rect width="64" height="64" rx="14" fill="#0B3B2E"/>
+  <path d="M32 11c5.2 6.4 6.2 13.6 0 20.6-6.2-7-5.2-14.2 0-20.6Z" fill="#C6A15B"/>
+  <path d="M17 47 26.5 27 32 38l5.5-11L47 47" fill="none" stroke="#C6A15B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.5 42h21" fill="none" stroke="#E2C98F" stroke-width="1.4" stroke-linecap="round"/>
+</svg>
