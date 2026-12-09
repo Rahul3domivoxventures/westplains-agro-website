@@ -180,7 +180,8 @@ export default async function handler(request) {
       console.error("Contact form is not configured: set RESEND_API_KEY or CONTACT_WEBHOOK_URL.", { name, email, interest });
       return json(503, {
         ok: false,
-        message: "Online delivery is being configured. Please email biourja.ops@biourja.com directly and we will respond promptly.",
+        fallbackEmail: "biourja.ops@biourja.com",
+        message: "Online delivery is being configured. Please send this enquiry by email and we will respond promptly.",
       });
     }
   } catch (error) {

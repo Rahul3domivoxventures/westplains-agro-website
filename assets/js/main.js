@@ -297,6 +297,14 @@
           }
         } else {
           showStatus((result && result.message) || "We could not send the enquiry. Please try again or email us directly.", "error");
+          if (result && result.fallbackEmail && status) {
+            var fallback = doc.createElement("a");
+            fallback.href = "mailto:" + result.fallbackEmail;
+            fallback.className = "text-link";
+            fallback.textContent = "Send this enquiry by email instead";
+            status.appendChild(doc.createElement("br"));
+            status.appendChild(fallback);
+          }
         }
       })
       .catch(function () {
